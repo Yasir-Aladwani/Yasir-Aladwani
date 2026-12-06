@@ -14,6 +14,4 @@
 <text x="199.9" y="185" font-size="12" font-weight="600" fill="#79C0FF" text-anchor="middle">Diarization</text>
 <rect x="247.8" y="169" width="50.3" height="24" rx="12" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-opacity="0.35"/>
 <text x="272.9" y="185" font-size="12" font-weight="600" fill="#79C0FF" text-anchor="middle">LLMs</text>
-<rect x="306.0" y="169" width="70.2" height="24" rx="12" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-opacity="0.35"/>
-<text x="341.2" y="185" font-size="12" font-weight="600" fill="#79C0FF" text-anchor="middle">Streamlit</text>
 </g></svg>
