@@ -95,7 +95,7 @@
 
 ## GitHub Stats
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Yasir-Aladwani&hide_current_streak=true&background=135,0D1117,10294A&border=1F6FEB&stroke=58A6FF&sideNums=58A6FF&sideLabels=E6EDF3&dates=8B949E&border_radius=16)](https://github.com/Yasir-Aladwani)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Yasir-Aladwani&hide_current_streak=true&background=135,0D1117,10294A&border=1F6FEB&stroke=58A6FF&sideNums=58A6FF&sideLabels=E6EDF3&dates=8B949E&border_radius=16&card_width=380&card_height=170)](https://github.com/Yasir-Aladwani)
 
 </div>
 
