@@ -79,57 +79,16 @@
 
 </div>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="8%" align="center">#</th>
-      <th width="35%">Project</th>
-      <th width="57%">Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><h3>1</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/WeshFahmna-AI">WeshFahmna&nbsp;AI&nbsp;-&nbsp;وش&nbsp;فهمنا؟</a></td>
-      <td>AI-powered call analysis combining speech recognition, speaker diarization, summarization, and sentiment analysis in a Streamlit dashboard</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>2</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/HudAI-Results-Showcase">HudAI&nbsp;-&nbsp;هُداي</a></td>
-      <td>Team project — AI-powered Islamic assistant for Hadith QA, Quran explanation, and faith-based support using LLMs &amp; RAG</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>3</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/Oil-Price-Prediction-LSTM-RNN">Oil&nbsp;Price&nbsp;Prediction</a></td>
-      <td>Time series forecasting of crude oil prices using LSTM and RNN neural networks</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>4</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/AI-Sleep-Health-Prediction-System">Sleep&nbsp;Health&nbsp;Prediction</a></td>
-      <td>Team project — AI system to predict sleep health and disorders based on lifestyle factors</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>5</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/AI-Worker-Safety-Monitoring-System">Worker&nbsp;Safety&nbsp;Monitoring</a></td>
-      <td>Team project — Real-time AI monitoring system to detect safety violations in industrial environments</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>6</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/Medical-Insurance-Cost-Analysis">Medical&nbsp;Insurance&nbsp;Analysis</a></td>
-      <td>EDA and ML model to predict medical insurance costs</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>7</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/Clustering-Algorithms-From-Scratch">Clustering&nbsp;From&nbsp;Scratch</a></td>
-      <td>K-Means and DBSCAN implemented from scratch with visualization</td>
-    </tr>
-    <tr>
-      <td align="center"><h3>8</h3></td>
-      <td><a href="https://github.com/Yasir-Aladwani/News-NLP-Classification">News&nbsp;NLP&nbsp;Classification</a></td>
-      <td>Classifying news headlines using N-grams and Naive Bayes</td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <a href="https://github.com/Yasir-Aladwani/WeshFahmna-AI"><img src="assets/projects/01-weshfahmna.svg" width="49%" alt="WeshFahmna AI"></a>
+  <a href="https://github.com/Yasir-Aladwani/HudAI-Results-Showcase"><img src="assets/projects/02-hudai.svg" width="49%" alt="HudAI"></a>
+  <a href="https://github.com/Yasir-Aladwani/Oil-Price-Prediction-LSTM-RNN"><img src="assets/projects/03-oil-price.svg" width="49%" alt="Oil Price Prediction"></a>
+  <a href="https://github.com/Yasir-Aladwani/AI-Sleep-Health-Prediction-System"><img src="assets/projects/04-sleep-health.svg" width="49%" alt="Sleep Health Prediction"></a>
+  <a href="https://github.com/Yasir-Aladwani/AI-Worker-Safety-Monitoring-System"><img src="assets/projects/05-worker-safety.svg" width="49%" alt="Worker Safety Monitoring"></a>
+  <a href="https://github.com/Yasir-Aladwani/Medical-Insurance-Cost-Analysis"><img src="assets/projects/06-medical-insurance.svg" width="49%" alt="Medical Insurance Analysis"></a>
+  <a href="https://github.com/Yasir-Aladwani/Clustering-Algorithms-From-Scratch"><img src="assets/projects/07-clustering.svg" width="49%" alt="Clustering From Scratch"></a>
+  <a href="https://github.com/Yasir-Aladwani/News-NLP-Classification"><img src="assets/projects/08-news-nlp.svg" width="49%" alt="News NLP Classification"></a>
+</p>
 
 ---
 <div align="center">
