@@ -101,15 +101,8 @@
 
 ---
 
-<div align="center">
-
 ## Connect With Me
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasiraladwani@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasir-aladwani-99669a402)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=Yasir-Aladwani&color=58A6FF&style=flat-square&label=Profile+Views)
-
-</div>
+<img align="right" src="https://komarev.com/ghpvc/?username=Yasir-Aladwani&color=58A6FF&style=flat-square&label=Profile+Views" alt="Profile Views">
+<a href="mailto:yasiraladwani@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://linkedin.com/in/yasir-aladwani-99669a402"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
