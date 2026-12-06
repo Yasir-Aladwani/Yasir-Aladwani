@@ -132,6 +132,15 @@
 </table>
 
 ---
+<div align="center">
+
+## GitHub Stats
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Yasir-Aladwani&theme=tokyonight&hide_border=true&hide_current_streak=true)](https://github.com/Yasir-Aladwani)
+
+</div>
+
+---
 
 <div align="center">
 
